@@ -1,0 +1,13 @@
+{
+  "name": "grill-with-whiteboard",
+  "owner": {
+    "name": "Marcos Xavier"
+  },
+  "plugins": [
+    {
+      "name": "grill-with-whiteboard",
+      "source": "./",
+      "description": "Interview in rounds to sharpen a plan, process or design, drawing a whiteboard and keeping a glossary and decisions doc as you go."
+    }
+  ]
+}

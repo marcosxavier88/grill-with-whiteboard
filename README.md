@@ -7,7 +7,7 @@ A Claude Code skill that interviews you in rounds to sharpen a plan, process or 
 As a plugin, in Claude Code:
 
 ```
-/plugin marketplace add <github-user>/grill-with-whiteboard
+/plugin marketplace add marcosxavier88/grill-with-whiteboard
 /plugin install grill-with-whiteboard@grill-with-whiteboard
 ```
 

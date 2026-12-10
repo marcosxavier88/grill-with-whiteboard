@@ -1,13 +1,21 @@
 {
   "name": "grill-with-whiteboard",
   "owner": {
-    "name": "Marcos Xavier"
+    "name": "Marcos Xavier",
+    "url": "https://github.com/marcosxavier88"
+  },
+  "metadata": {
+    "description": "A single Claude Code plugin: an interview skill that sharpens a plan with a whiteboard and a decisions doc.",
+    "version": "1.0.0"
   },
   "plugins": [
     {
       "name": "grill-with-whiteboard",
       "source": "./",
-      "description": "Interview in rounds to sharpen a plan, process or design, drawing a whiteboard and keeping a glossary and decisions doc as you go."
+      "version": "1.0.0",
+      "description": "Interview in rounds to sharpen a plan, process or design, drawing a whiteboard and keeping a glossary and decisions doc as you go.",
+      "license": "MIT",
+      "keywords": ["grill", "interview", "whiteboard", "planning"]
     }
   ]
 }
